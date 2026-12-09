@@ -45,7 +45,7 @@
         43.34095
       ],
       "origen": "https://download.mapsforge.org/maps/v5/europe/spain/castilla-y-leon.map",
-      "url": "https://download.mapsforge.org/maps/v5/europe/spain/castilla-y-leon.map"
+      "url": "https://github.com/cesar-velocimetro/mapas-espana/releases/download/mapsforge-prueba-1/castilla-y-leon.map"
     },
     "madrid": {
       "nombre": "Madrid",
